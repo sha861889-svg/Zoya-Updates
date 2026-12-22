@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "configVersion": 1,
+  "updatedAt": "2026-12-22",
+  "chatModels": [
+    "gemini-3.8-flash",
+    "gemini-3.7-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite",
+    "gemini-flash-latest"
+  ],
+  "liveModels": [
+    "models/gemini-4-live",
+    "models/gemini-3.8-live",
+    "models/gemini-3.1-flash-live-preview",
+    "models/gemini-2.5-flash-native-audio-preview-12-2025"
+  ],
+  "ttsModels": [
+    "gemini-2.5-flash-preview-tts",
+    "gemini-2.5-pro-preview-tts",
+    "gemini-3.8-flash-tts",
+    "gemini-3.1-flash-tts-preview"
+  ],
+  "extraSystemInstruction": "",
+  "otaNotice": "OTA Live Config active hai — voice prompts aur Gemini model list bina APK reinstall ke auto-sync hoti hai."
+}
