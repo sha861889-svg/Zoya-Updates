@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "configVersion": 1,
-  "updatedAt": "2026-12-22",
+  "configVersion": 2,
+  "updatedAt": "2026-12-24",
   "chatModels": [
     "gemini-3.8-flash",
     "gemini-3.7-flash",
@@ -24,6 +24,6 @@
     "gemini-3.8-flash-tts",
     "gemini-3.1-flash-tts-preview"
   ],
-  "extraSystemInstruction": "",
-  "otaNotice": "OTA Live Config active hai — voice prompts aur Gemini model list bina APK reinstall ke auto-sync hoti hai."
+  "extraSystemInstruction": "Har jawab asli insaan jaisa natural, chhote 1-3 sentences me aur situation ke hisab se mature rakho; robotic lines ya be-wajah lambi lectures avoid karo.",
+  "otaNotice": "Zoya v1.5.5 Natural Voice & Real Friendly/Girlfriend Persona active hai!"
 }
