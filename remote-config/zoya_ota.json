@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "configVersion": 4,
+  "configVersion": 5,
   "updatedAt": "2026-12-29",
   "chatModels": [
     "gemini-3.8-flash",
@@ -25,5 +25,5 @@
     "gemini-3.1-flash-tts-preview"
   ],
   "extraSystemInstruction": "Har jawab asli insaan jaisa natural, chhote 1-3 sentences me aur situation ke hisab se mature rakho; galat ya badtameezi wali baaton par self-respect ke saath natural Hinglish me roko.",
-  "otaNotice": "Zoya v1.5.7: 3 Signature Themes, Particle Orb Bento Home, Unlimited Voice & Smooth Auto-Actions live hai!"
+  "otaNotice": "Zoya v1.5.8: Live Voice, Mic Stability, Vault Safety & Full UI Polish Update!"
 }
